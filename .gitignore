@@ -1,0 +1,31 @@
+# Backups
+*.bak
+*.old
+*.backup
+*~
+
+# Logs and caches
+*.log
+*.cache
+.cache/
+**/.cache/
+
+# Secrets
+.env
+.env.*
+!.env.example
+*.token
+*.pem
+*.key
+secrets/
+credentials/
+
+# Runtime
+*.pid
+*.sock
+
+# Editor and OS
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

@@ -1,0 +1,3 @@
+spotify
+vesktop-bin
+yay-bin
