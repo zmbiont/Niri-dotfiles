@@ -1,6 +1,12 @@
 # Dotfiles
 
 Personal configuration files for Arch Linux, managed with **GNU Stow**.
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/cce95d9c-9c22-4214-9daa-7ce41286d162" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/2395c1ab-a840-416b-86a3-9660e560509d" />
+
+
+
+
 
 ## Environment
 
